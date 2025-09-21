@@ -43,7 +43,7 @@ Alternatively, you can just use [personalDNSfilter](https://github.com/IngoZenz/
 >assetbundle-info.sekai-en.com your-device-ip
 ```
 
-You now should have succesfully performed an MITM attack on Project Sekai, and you can use MikuMikuLoader!
+You now should have successfully prepared an MITM attack on Project Sekai, and you can use MikuMikuLoader!
 
 ### Create custom story
 
@@ -68,3 +68,9 @@ Finally, press "Generate and export mod from scenes", and MikuMikuLoader should 
  - `StoryName-logo.ab`: Contains the logo
 
 Additionally, all necessary configuration files should now be modified to now inject your story.
+
+### View Custom Story
+
+With your target device having the CA installed, and configured to point at MikuMikuLoader via DNS or personalDNSfilter, you should be able to simply launch Project Sekai and have your stories injected! On the first launch, the game should ask to download an small amount of needed files, which are the 3 assetbundles generated beforehand.  
+
+Now, just go to the stories, and scroll down to the story with either your custom logo, or the default MikuMikuLoader Custom Story logo. The "Whip yourself into shape" event should have been replaced with your new story. 
