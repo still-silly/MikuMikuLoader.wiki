@@ -43,6 +43,10 @@ Alternatively, you can just use [personalDNSfilter](https://github.com/IngoZenz/
 >assetbundle-info.sekai-en.com your-device-ip
 ```
 
+### Force Project Sekai to respect our totally real CA
+
+By default (atleast on Android), Project Sekai uses SSL-pinning, which means it won't trust the CA you generated. To bypass this, you can either root your device and use something like [Cert Fixer](https://github.com/pwnlogs/cert-fixer) to install it as a system CA, or you can patch the APK with [android-ssl-pinning-bypass](https://github.com/timothyhay256/android-ssl-pinning-bypass-decompressed-aligned) (my fork linked with slight modifications to make it work properly) and install the newly patched APK. If you already have any copy of Project Sekai, you can also try using something like [APK-Renamer](https://github.com/dvaoru/ApkRenamer) to change the name and identifier, so you can have both copies installed.
+
 You now should have successfully prepared an MITM attack on Project Sekai, and you can use MikuMikuLoader!
 
 ### Create custom story
